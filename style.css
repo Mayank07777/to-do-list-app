@@ -1,0 +1,80 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  background-color: #774936;
+}
+.container{
+  width: 100%;
+}
+.todo-app{
+   border: none;
+   width: 100%;
+   margin: 100px auto 20px ;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   max-width: 546px;
+   background-color: #F5D0C5;
+   padding:10px;
+}
+.todo-app-text{
+  display: flex;
+  justify-content: center;
+}
+.todo-app h1{
+  position: relative;
+  margin:auto 10px ;
+}
+.todo-app img{
+  height: 50px;
+  width: 20%;
+}
+.input{
+  margin: 20px auto;
+  height: 5vh;
+  width: 50%;
+  border-radius: 10px;
+  background-color: #e2aa91;
+  display: flex;
+  align-items: center;
+  
+}
+#inputvalue{
+  height: 5vh;
+  width: 50%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+}
+.input button{
+  height: 5vh;
+  width: 20%;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #3C0000;
+  color: white;
+  margin-left: 62px;
+}
+.list{
+  width: 80%;
+  border-radius: 10px;
+  padding: 30px;
+  margin-right: 20px;
+  background-color: #e2aa91;
+}
+#listul li{
+  margin-bottom:10px ;
+}
+.del{
+  margin-left: 200px;
+  border-radius: 10px;
+  background: transparent;
+  border: none;
+}
